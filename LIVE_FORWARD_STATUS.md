@@ -1,6 +1,6 @@
 # Live Forward Scanner Status
 
-Last run: 2026-11-30T12:55:26.909179+00:00
+Last run: 2026-12-01T03:26:34.268314+00:00
 
 ## Account
 - Equity: $99.60 (target $1000.00)
@@ -8,7 +8,7 @@ Last run: 2026-11-30T12:55:26.909179+00:00
 - Open positions: 0 / 3 (max 1 per market bucket)
 - Pending orders: 3
 - Closed trades: 1
-- Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [], 'min_rr': 1.8, 'monthly_dd_pct': 0.003950999999999994}
+- Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [], 'min_rr': 1.8, 'monthly_dd_pct': 0.0}
 - Dynamic thresholds: s_min 2.6 | min_rr 1.8
 
 ## Open Positions
