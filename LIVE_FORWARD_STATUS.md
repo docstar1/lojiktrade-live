@@ -1,23 +1,24 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-01T21:46:46.626970+00:00
+Last run: 2026-12-02T17:10:50.940564+00:00
 
 ## Account
 - Equity: $99.60 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
-- Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 2
+- Open positions: 1 / 3 (max 1 per market bucket)
+- Pending orders: 1
 - Closed trades: 1
 - Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [], 'min_rr': 1.8, 'monthly_dd_pct': 0.0}
 - Dynamic thresholds: s_min 2.6 | min_rr 1.8
 
 ## Open Positions
-_None_
+| Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
+|---|---|---|---|---|---|---|---|---|
+| BEL.NS | IndiaNSE | 1d | P3_SWEEP | short | 414.5000 | 425.6321 | 391.1225 | -0.27 |
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
-| BEL.NS | IndiaNSE | 1d | P3_SWEEP | short | 414.5000 | 425.6321 | 391.1225 | 3.42 |
 | HAL.NS | IndiaNSE | 1d | F3_BREAKOUT | long | 5057.5552 | 4630.2951 | 5997.5274 | 3.03 |
 
 ## Recent Closed Trades
