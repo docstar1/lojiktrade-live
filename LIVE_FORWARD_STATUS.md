@@ -1,30 +1,29 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-03T18:49:00.625150+00:00
+Last run: 2026-12-04T09:51:19.772869+00:00
 
 ## Account
-- Equity: $99.60 (target $1000.00)
+- Equity: $96.44 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
-- Open positions: 1 / 3 (max 1 per market bucket)
+- Open positions: 0 / 3 (max 1 per market bucket)
 - Pending orders: 1
-- Closed trades: 1
-- Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [], 'min_rr': 1.8, 'monthly_dd_pct': 0.0}
-- Dynamic thresholds: s_min 2.6 | min_rr 1.8
+- Closed trades: 2
+- Block stats: {'consecutive_losses': 1, 's_min_current': 2.75, 'min_rr_current': 1.9, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.031787257695301205}
+- Dynamic thresholds: s_min 2.75 | min_rr 1.9
 
 ## Open Positions
-| Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
-|---|---|---|---|---|---|---|---|---|
-| BEL.NS | IndiaNSE | 1d | P3_SWEEP | short | 414.5000 | 425.6321 | 391.1225 | -0.27 |
+_None_
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
-| HAL.NS | IndiaNSE | 1d | F3_BREAKOUT | long | 5057.5552 | 4630.2951 | 5997.5274 | 3.03 |
+| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1060.8205 | 1010.0412 | 1162.3790 | 2.80 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
 |---|---|---|---|---|---|---|
 | HAL.NS | IndiaNSE | 1d | MA7_TRUE | long | -0.1317 | TIME_FLAT_EXIT |
+| BEL.NS | IndiaNSE | 1d | P3_SWEEP | short | -1.0596 | stop |
 
 
 ## Two-pot plan (2026-11-09)
