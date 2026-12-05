@@ -1,12 +1,12 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-05T01:22:23.405109+00:00
+Last run: 2026-12-05T09:26:44.128168+00:00
 
 ## Account
 - Equity: $96.44 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
 - Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 0
+- Pending orders: 1
 - Closed trades: 2
 - Block stats: {'consecutive_losses': 1, 's_min_current': 2.75, 'min_rr_current': 1.9, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.031787257695301205}
 - Dynamic thresholds: s_min 2.75 | min_rr 1.9
@@ -15,7 +15,9 @@ Last run: 2026-12-05T01:22:23.405109+00:00
 _None_
 
 ## Pending Orders
-_None_
+| Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
+|---|---|---|---|---|---|---|---|---|
+| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1060.4656 | 1009.6864 | 1162.0242 | 2.80 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
