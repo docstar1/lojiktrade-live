@@ -1,6 +1,6 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-08T15:56:11.694009+00:00
+Last run: 2026-12-09T01:37:27.820621+00:00
 
 ## Account
 - Equity: $96.44 (target $1000.00)
@@ -14,7 +14,7 @@ Last run: 2026-12-08T15:56:11.694009+00:00
 ## Open Positions
 | Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
 |---|---|---|---|---|---|---|---|---|
-| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1060.4656 | 1063.0046 | 1162.0242 | 0.39 |
+| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1060.4656 | 1063.0046 | 1162.0242 | 0.54 |
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
