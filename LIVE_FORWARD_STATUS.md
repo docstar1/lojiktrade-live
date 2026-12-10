@@ -1,12 +1,12 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-09T13:38:34.195478+00:00
+Last run: 2026-12-10T04:35:40.744932+00:00
 
 ## Account
 - Equity: $98.17 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
 - Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 2
+- Pending orders: 3
 - Closed trades: 3
 - Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.014379760801405026}
 - Dynamic thresholds: s_min 2.6 | min_rr 1.8
@@ -17,8 +17,9 @@ _None_
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
-| RELIANCE.NS | IndiaNSE | 1d | P3_SWEEP | long | 1305.5000 | 1290.7696 | 1336.4338 | 3.27 |
-| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1062.2356 | 1009.4763 | 1167.7542 | 2.80 |
+| BEL.NS | IndiaNSE | 1h | P3_SWEEP | short | 420.6500 | 422.6652 | 416.4181 | 3.26 |
+| HAL.NS | IndiaNSE | 1h | F3_BREAKOUT | long | 5529.6622 | 5430.3464 | 5748.1568 | 3.15 |
+| TCS.NS | IndiaNSE | 1h | MA7_TRUE | long | 2651.3538 | 2604.9138 | 2744.2338 | 2.95 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
