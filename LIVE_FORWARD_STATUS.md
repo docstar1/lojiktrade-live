@@ -1,15 +1,15 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-10T20:13:16.764135+00:00
+Last run: 2026-12-11T10:15:47.229632+00:00
 
 ## Account
-- Equity: $98.17 (target $1000.00)
+- Equity: $91.46 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
 - Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 1
-- Closed trades: 3
-- Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.014379760801405026}
-- Dynamic thresholds: s_min 2.6 | min_rr 1.8
+- Pending orders: 2
+- Closed trades: 4
+- Block stats: {'consecutive_losses': 1, 's_min_current': 2.75, 'min_rr_current': 1.9, 'blocked': True, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}, {'symbol': 'RELIANCE.NS', 'direction': 'long', 'tf': '1d', 'until': '2026-12-13 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.08180327110723738, 'block_reason': 'ELDER_6PCT_PIRANHA_GUARD'}
+- Dynamic thresholds: s_min 2.75 | min_rr 1.9
 
 ## Open Positions
 _None_
@@ -17,7 +17,8 @@ _None_
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
-| RELIANCE.NS | IndiaNSE | 1d | P3_SWEEP | long | 1305.5000 | 1290.7696 | 1336.4338 | 3.24 |
+| M&M.NS | IndiaNSE | 1h | F3_BREAKOUT | long | 3463.5554 | 3365.7343 | 3678.7617 | 3.08 |
+| BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 1067.6708 | 1013.6258 | 1175.7608 | 2.80 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
@@ -25,6 +26,7 @@ _None_
 | HAL.NS | IndiaNSE | 1d | MA7_TRUE | long | -0.1317 | TIME_FLAT_EXIT |
 | BEL.NS | IndiaNSE | 1d | P3_SWEEP | short | -1.0596 | stop |
 | BAJFINANCE.NS | IndiaNSE | 1d | MA7_TRUE | long | 0.5993 | TIME_PROFIT_HARVEST |
+| RELIANCE.NS | IndiaNSE | 1d | P3_SWEEP | long | -2.2802 | stop |
 
 
 ## Two-pot plan (2026-11-09)
