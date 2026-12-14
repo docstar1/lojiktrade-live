@@ -1,12 +1,12 @@
 # Live Forward Scanner Status
 
-Last run: 2026-12-13T23:23:44.657590+00:00
+Last run: 2026-12-14T10:53:55.900558+00:00
 
 ## Account
 - Equity: $91.46 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
 - Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 1
+- Pending orders: 0
 - Closed trades: 4
 - Block stats: {'consecutive_losses': 1, 's_min_current': 2.75, 'min_rr_current': 1.9, 'blocked': True, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}, {'symbol': 'RELIANCE.NS', 'direction': 'long', 'tf': '1d', 'until': '2026-12-13 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.08180327110723738, 'block_reason': 'ELDER_6PCT_PIRANHA_GUARD'}
 - Dynamic thresholds: s_min 2.75 | min_rr 1.9
@@ -15,9 +15,7 @@ Last run: 2026-12-13T23:23:44.657590+00:00
 _None_
 
 ## Pending Orders
-| Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
-|---|---|---|---|---|---|---|---|---|
-| M&M.NS | IndiaNSE | 1h | F3_BREAKOUT | long | 3463.5554 | 3365.7343 | 3678.7617 | 3.08 |
+_None_
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
