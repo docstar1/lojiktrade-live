@@ -1,6 +1,6 @@
 # Live Forward Scanner Status
 
-Last run: 2027-01-01T09:42:36.167506+00:00
+Last run: 2027-01-01T17:44:37.530655+00:00
 
 ## Account
 - Equity: $91.46 (target $1000.00)
@@ -14,7 +14,7 @@ Last run: 2027-01-01T09:42:36.167506+00:00
 ## Open Positions
 | Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
 |---|---|---|---|---|---|---|---|---|
-| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 400.8034 | 408.1869 | 1.38 |
+| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 400.8034 | 408.1869 | 1.40 |
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
