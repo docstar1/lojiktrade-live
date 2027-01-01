@@ -1,25 +1,25 @@
 # Live Forward Scanner Status
 
-Last run: 2027-01-01T02:08:15.643777+00:00
+Last run: 2027-01-01T09:42:36.167506+00:00
 
 ## Account
 - Equity: $91.46 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
-- Open positions: 0 / 3 (max 1 per market bucket)
-- Pending orders: 3
+- Open positions: 1 / 3 (max 1 per market bucket)
+- Pending orders: 1
 - Closed trades: 4
 - Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}, {'symbol': 'RELIANCE.NS', 'direction': 'long', 'tf': '1d', 'until': '2026-12-13 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.0}
 - Dynamic thresholds: s_min 2.6 | min_rr 1.8
 
 ## Open Positions
-_None_
+| Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
+|---|---|---|---|---|---|---|---|---|
+| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 400.8034 | 408.1869 | 1.38 |
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
-| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 392.9277 | 408.1869 | 3.41 |
-| BAJFINANCE.NS | IndiaNSE | 1d | F3_BREAKOUT | long | 1101.7964 | 1040.9321 | 1235.6979 | 3.00 |
-| LT.NS | IndiaNSE | 1d | MA7_TRUE | long | 4169.3137 | 4039.1866 | 4429.5679 | 2.80 |
+| LT.NS | IndiaNSE | 1d | MA7_TRUE | long | 4173.7906 | 4042.6221 | 4436.1277 | 2.80 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
