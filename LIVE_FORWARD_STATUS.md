@@ -1,12 +1,12 @@
 # Live Forward Scanner Status
 
-Last run: 2027-01-02T03:01:36.662138+00:00
+Last run: 2027-01-02T10:15:17.351074+00:00
 
 ## Account
 - Equity: $91.46 (target $1000.00)
 - Risk %: 3.0% (max 3.0%)
 - Open positions: 1 / 3 (max 1 per market bucket)
-- Pending orders: 3
+- Pending orders: 1
 - Closed trades: 4
 - Block stats: {'consecutive_losses': 0, 's_min_current': 2.6, 'min_rr_current': 1.8, 'blocked': False, 'cooldowns': [{'symbol': 'BEL.NS', 'direction': 'short', 'tf': '1d', 'until': '2026-12-05 00:00:00+00:00'}, {'symbol': 'RELIANCE.NS', 'direction': 'long', 'tf': '1d', 'until': '2026-12-13 00:00:00+00:00'}], 'min_rr': 1.8, 'monthly_dd_pct': 0.0}
 - Dynamic thresholds: s_min 2.6 | min_rr 1.8
@@ -14,14 +14,12 @@ Last run: 2027-01-02T03:01:36.662138+00:00
 ## Open Positions
 | Symbol | Market | TF | Arch | Dir | Entry | Stop | Target | Unreal R |
 |---|---|---|---|---|---|---|---|---|
-| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 400.8034 | 408.1869 | 1.72 |
+| BEL.NS | IndiaNSE | 1d | P3_SWEEP | long | 397.8500 | 400.8034 | 408.1869 | 1.40 |
 
 ## Pending Orders
 | Symbol | Market | TF | Arch | Dir | Limit | Stop | Target | Score |
 |---|---|---|---|---|---|---|---|---|
 | LT.NS | IndiaNSE | 1d | MA7_TRUE | long | 4173.7906 | 4042.6221 | 4436.1277 | 2.80 |
-| ICICIBANK.NS | IndiaNSE | 1d | MA7_TRUE | long | 1615.5741 | 1564.6727 | 1717.3770 | 2.80 |
-| HAL.NS | IndiaNSE | 1d | MA7_TRUE | long | 5376.9431 | 5087.9145 | 5955.0002 | 2.80 |
 
 ## Recent Closed Trades
 | Symbol | Market | TF | Arch | Dir | PnL R | Reason |
